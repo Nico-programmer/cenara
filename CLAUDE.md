@@ -47,7 +47,7 @@ Lee este archivo y `TODO.md` antes de responder. Lo que diga el código manda so
 - **El frontend se hace entre los dos:** el usuario quiere aprender React + TypeScript. Claude explica cómo funciona cada parte y hace las pantallas y Tailwind; el usuario ayuda, sobre todo con las peticiones a la API (Claude le pasa el código por partes y lo revisa).
 - Si el usuario dice "hazlo tú", Claude hace ese cambio.
 - Las migraciones las corre el usuario.
-- Antes de decir qué sigue, leer `TODO.md`. Si falta algo, se agrega.
+- Antes de decir qué sigue, leer `TODO.md`. Es una guía, no una camisa de fuerza: el usuario decide el orden y qué se cambia. Si falta algo, se agrega.
 - Una tarea se marca `[ ✅ ]` solo después de que el usuario la prueba.
 - Al terminar algo: marcar el TODO y dar el nombre del commit en inglés (`feat:`, `fix:`, `chore:`).
 - Ir módulo por módulo: primero la API, luego su pantalla, probar y seguir.
