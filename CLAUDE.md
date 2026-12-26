@@ -10,7 +10,7 @@ Lee este archivo y `TODO.md` antes de responder. Lo que diga el código manda so
 
 ## Decisiones
 - **Backend:** Django + Django REST Framework, en `backend/`.
-- **Frontend:** React + Vite + Tailwind CSS, en `frontend/`. El HTML se escribe dentro de los componentes de React (JSX), no en plantillas de Django.
+- **Frontend:** React + TypeScript + Vite + Tailwind CSS, en `frontend/`. El HTML se escribe dentro de los componentes de React (TSX), no en plantillas de Django.
 - **Base de datos:** SQLite en desarrollo y PostgreSQL en el servidor, con `DATABASE_URL` en el `.env`. Sin `DATABASE_URL`, usa SQLite. No usar funciones que solo existan en PostgreSQL.
 - **PC de desarrollo:** tiene 4 GB de RAM. No proponer Docker, PostgreSQL local ni herramientas pesadas.
 - **Ingreso:** sesión de Django con cookie. **No usar JWT.**
@@ -44,7 +44,7 @@ Lee este archivo y `TODO.md` antes de responder. Lo que diga el código manda so
 
 ## Cómo trabajamos
 - **El usuario escribe el Python:** modelos, serializers, servicios, vistas, URLs y settings. Claude le pasa el código por partes, revisa lo que pegó y dice qué está mal, en qué archivo y línea.
-- **Claude hace el frontend:** React y Tailwind.
+- **El frontend se hace entre los dos:** el usuario quiere aprender React + TypeScript. Claude explica cómo funciona cada parte y hace las pantallas y Tailwind; el usuario ayuda, sobre todo con las peticiones a la API (Claude le pasa el código por partes y lo revisa).
 - Si el usuario dice "hazlo tú", Claude hace ese cambio.
 - Las migraciones las corre el usuario.
 - Antes de decir qué sigue, leer `TODO.md`. Si falta algo, se agrega.

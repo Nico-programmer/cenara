@@ -15,12 +15,12 @@ Marcas: `[ ✅ ]` hecho, `[ ⭕ ]` incompleto, `[ ]` pendiente. Una sección a l
 - [ ✅ ] Logo sin fondo y favicon
 - [ ✅ ] Conocer cómo trabaja un restaurante: experiencia propia con un negocio de comida
 - [ ✅ ] Crear el repositorio con las carpetas `backend/` y `frontend/`
-- [ ] Revisar qué versión de Django REST Framework es compatible con el Django que se va a usar
+- [ ✅ ] Revisar qué versión de Django REST Framework es compatible con el Django que se va a usar
 - [ ] Hacer el diseño en Claude Design y guardarlo en `design/`
 
 ## 2. Base del sistema
 ### Backend
-- [ ] Crear el proyecto Django con `.env`, `es-co` y `America/Bogota`
+- [ ✅ ] Crear el proyecto Django con `.env`, `es-co` y `America/Bogota`
 - [ ] Base de datos con `DATABASE_URL`: SQLite en el PC y PostgreSQL en el servidor
 - [ ] Crear las apps: users, restaurants, menu, orders, cash, inventory y reports
 - [ ] Modelo de usuario propio antes de la primera migración; username siempre en minúscula
@@ -28,7 +28,7 @@ Marcas: `[ ✅ ]` hecho, `[ ⭕ ]` incompleto, `[ ]` pendiente. Una sección a l
 - [ ] Vista base que filtre todo por el restaurante del usuario
 - [ ] Documentación automática de la API
 ### Frontend
-- [ ] Crear el proyecto React con Vite
+- [ ✅ ] Crear el proyecto React con Vite
 - [ ] Instalar Tailwind CSS y poner los colores, letras y tamaños del diseño en el tema
 - [ ] Colores con variables de CSS, para que cada restaurante cambie su paleta
 - [ ] Pasar `/api/` al backend con el proxy de Vite
