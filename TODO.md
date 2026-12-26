@@ -24,7 +24,7 @@ Marcas: `[ ✅ ]` hecho, `[ ⭕ ]` incompleto, `[ ]` pendiente. Una sección a l
 - [ ] Base de datos con `DATABASE_URL`: SQLite en el PC y PostgreSQL en el servidor
 - [ ] Crear las apps: users, restaurants, menu, orders, cash, inventory y reports
 - [ ] Modelo de usuario propio antes de la primera migración; username siempre en minúscula
-- [ ] Modelo de restaurante: nombre, logo, color, enlace y suscripción
+- [ ] Modelo de restaurante: nombre, enlace, logo, color principal y secundario (por defecto los de Cenara), vencimiento de la suscripción y activo
 - [ ] Vista base que filtre todo por el restaurante del usuario
 - [ ] Documentación automática de la API
 ### Frontend
@@ -61,8 +61,11 @@ Marcas: `[ ✅ ]` hecho, `[ ⭕ ]` incompleto, `[ ]` pendiente. Una sección a l
 ## 4. Administración
 ### Backend
 - [ ] Restaurantes: crear, editar e inactivar (solo superusuario)
+- [ ] Sedes del restaurante, antes de mesas, pedidos y caja: se crea sola una "Principal"; la carta es del restaurante, y mesas, pedidos, caja, inventario y agotados son de cada sede
+- [ ] Cada usuario trabaja en una sede de su restaurante; el administrador ve todas
 - [ ] Usuarios del restaurante con sus roles
 - [ ] Configuración: logo, color, dirección, horario e impuesto al consumo
+- [ ] Sacar la paleta del logo con Pillow, sin IA; si es blanco y negro, ofrecer paletas listas
 - [ ] Pruebas automáticas: un restaurante no puede ver datos de otro
 ### Frontend
 - [ ] Panel del superusuario
@@ -86,7 +89,7 @@ Marcas: `[ ✅ ]` hecho, `[ ⭕ ]` incompleto, `[ ]` pendiente. Una sección a l
 - [ ] Pantalla para manejar categorías y platos
 - [ ] Pantalla para subir la carta física: tomar o escoger fotos, ordenar las páginas y ver cómo queda
 - [ ] Galería de imágenes con buscador, para reutilizarlas en los platos
-- [ ] Escoger logo y paleta con vista previa
+- [ ] Subir el logo, ver la paleta que sale de él y aceptarla, escoger otro color del logo o dejar la de Cenara
 - [ ] Carta pública para celular, con logo y color del restaurante
 - [ ] Descargar el QR para imprimir
 
@@ -172,7 +175,6 @@ Marcas: `[ ✅ ]` hecho, `[ ⭕ ]` incompleto, `[ ]` pendiente. Una sección a l
 - [ ] Pasar las imágenes a un almacenamiento aparte si el disco se queda corto
 - [ ] Factura electrónica
 - [ ] Que el cliente pida desde el QR
-- [ ] Varias sedes por restaurante
 - [ ] Cobro automático de la suscripción
 - [ ] Aplicación para celular (ahí se vuelve a evaluar el uso de tokens)
 
