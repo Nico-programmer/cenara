@@ -10,6 +10,8 @@ class UserManager(DjangoUserManager):
 class User(AbstractUser):
     objects = UserManager()
 
+    restaurant = models.ForeignKey('restaurants.Restaurant', on_delete=models.PROTECT, null=True, blank=True, related_name='users')
+
     def save(self, *args, **kwargs):
         self.username = self.username.lower()
         super().save(*args, **kwargs)
